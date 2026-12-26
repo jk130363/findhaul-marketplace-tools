@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>FindHaul Marketplace Tools</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <header><span class="mark">F</span><div><strong>FindHaul</strong><small>Marketplace Tools</small></div></header>
+      <label for="source">Marketplace URL or Weidian item ID</label>
+      <div class="input-row"><input id="source" inputmode="url" placeholder="Weidian, Taobao, Tmall or 1688" /><button id="convert" type="button">Inspect</button></div>
+      <p id="notice" role="status">Open a supported item page or paste its direct URL.</p>
+      <section id="result" hidden>
+        <div class="result-head"><div><small id="item-label">ITEM ID</small><strong id="item-id"></strong></div><button id="copy-all" type="button" class="secondary">Copy all</button></div>
+        <div id="links" class="links"></div>
+        <div class="actions"><button id="search" type="button" class="secondary">Open live catalog</button><button id="open-site" type="button" class="secondary">Open web tool</button></div>
+      </section>
+      <footer>No referral codes. Input is processed locally.</footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
